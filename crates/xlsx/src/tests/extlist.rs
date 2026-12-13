@@ -133,8 +133,8 @@ fn a_modelled_extension_with_an_unmodelled_child_is_reported_dropped() {
 
 #[test]
 fn libreoffice_reference_string_syntax_round_trips_separately_from_ref_mode() {
-    use gridcraft_core::CellRef;
-    use gridcraft_model::IndirectReferenceSyntax::{CalcA1, CalcA1ExcelA1, ExcelA1, ExcelR1C1, Unspecified};
+    use werdensreken_core::CellRef;
+    use werdensreken_model::IndirectReferenceSyntax::{CalcA1, CalcA1ExcelA1, ExcelA1, ExcelR1C1, Unspecified};
 
     const URI: &str = "{7626C862-2A13-11E5-B345-FEFF819CDC9F}";
     const LOEXT: &str = "http://schemas.libreoffice.org/";
@@ -162,7 +162,7 @@ fn libreoffice_reference_string_syntax_round_trips_separately_from_ref_mode() {
         assert_eq!(wb.calc.r1c1, mode == "R1C1");
         assert_eq!(wb.calc.indirect_reference_syntax, setting);
         assert_eq!(report.warnings.iter().any(|warning| warning.contains(URI)), syntax.is_some() && setting.is_none());
-        assert!(!report.warnings.iter().any(|warning| warning.contains("GridCraft uses A1 for INDIRECT")));
+        assert!(!report.warnings.iter().any(|warning| warning.contains("Werdens Reken uses A1 for INDIRECT")));
 
         let saved = write_xlsx(&wb).unwrap();
         let (reopened, _) = read_xlsx(&saved).unwrap();
@@ -192,7 +192,7 @@ fn libreoffice_reference_string_syntax_round_trips_separately_from_ref_mode() {
 
 #[test]
 fn a_new_workbook_has_no_ext_lists() {
-    let saved = write_xlsx(&gridcraft_model::Workbook::new()).unwrap();
+    let saved = write_xlsx(&werdensreken_model::Workbook::new()).unwrap();
     assert!(!part(&saved, "xl/workbook.xml").contains("extLst"));
     assert!(!part(&saved, "xl/worksheets/sheet1.xml").contains("extLst"));
 }

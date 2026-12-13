@@ -1,5 +1,5 @@
-use gridcraft_core::{CellRef, Value};
-use gridcraft_engine::Session;
+use werdensreken_core::{CellRef, Value};
+use werdensreken_engine::Session;
 use serde_json::{Value as Json, json};
 
 fn workbook() -> Session {

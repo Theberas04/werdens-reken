@@ -41,10 +41,10 @@ class NightlyMetadata(unittest.TestCase):
         for key in POLICY.ASSOCIATIONS:
             self.assertNotIn(key, rendered)
         self.assertNotEqual(rendered["CFBundleIdentifier"], stable["CFBundleIdentifier"])
-        self.assertEqual(rendered["CFBundleIdentifier"], "ai.storyteller.gridcraft.nightly")
-        self.assertEqual(rendered["CFBundleExecutable"], "GridCraft")
-        self.assertEqual(rendered["GridCraftVersion"], VERSION)
-        self.assertEqual(rendered["GridCraftBuildCommit"], COMMIT)
+        self.assertEqual(rendered["CFBundleIdentifier"], "nl.werdensmedia.werdensreken.nightly")
+        self.assertEqual(rendered["CFBundleExecutable"], "Werdens Reken")
+        self.assertEqual(rendered["Werdens RekenVersion"], VERSION)
+        self.assertEqual(rendered["Werdens RekenBuildCommit"], COMMIT)
         self.assertTrue(VERSION.startswith(rendered["CFBundleVersion"] + "-nightly."))
         for key in ("LSMinimumSystemVersion", "CFBundleLocalizations", "NSHighResolutionCapable", "NSHumanReadableCopyright"):
             self.assertEqual(rendered[key], stable[key])
@@ -69,8 +69,8 @@ class NightlyMetadata(unittest.TestCase):
         with mock.patch.object(sys, "argv", argv):
             runpy.run_path(str(helper), run_name="__main__")
         result = plistlib.loads(self.output.read_bytes())
-        self.assertEqual(result["GridCraftVersion"], VERSION)
-        self.assertEqual(result["GridCraftBuildCommit"], COMMIT)
+        self.assertEqual(result["Werdens RekenVersion"], VERSION)
+        self.assertEqual(result["Werdens RekenBuildCommit"], COMMIT)
         self.assertEqual(self.template.read_bytes(), self.original)
 
     def test_template_alias_or_nonfile_refuses_before_output(self):
@@ -195,7 +195,7 @@ class NightlyMetadata(unittest.TestCase):
             with mock.patch.object(POLICY.OwnedBuildRoot, "_parent", swap_after_parent_open):
                 POLICY.write_plist(self.template, destination, VERSION, COMMIT)
             self.assertFalse((Path(external) / "Info.plist").exists())
-            self.assertEqual(plistlib.loads((retained / "Info.plist").read_bytes())["GridCraftVersion"], VERSION)
+            self.assertEqual(plistlib.loads((retained / "Info.plist").read_bytes())["Werdens RekenVersion"], VERSION)
 
 
 if __name__ == "__main__":

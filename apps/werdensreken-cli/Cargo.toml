@@ -1,0 +1,26 @@
+[package]
+name = "werdensreken-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Werdens Reken command line: inspect, convert, evaluate, script and serve MCP without a window"
+publish = false
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "werdensreken-cli"
+path = "src/main.rs"
+
+[dependencies]
+werdensreken-sandbox = { workspace = true }
+werdensreken-engine = { workspace = true }
+werdensreken-mcp = { workspace = true }
+# `mcp`: the closed-app choice and starting the desktop app beside the CLI.
+craft-control = { workspace = true, features = ["agents"] }
+serde_json = { workspace = true }
+log = { workspace = true }
+# `check`: validating the packages Werdens Reken writes (content types, relationships).
+zip = { workspace = true }
+quick-xml = { workspace = true }

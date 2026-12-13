@@ -2956,290 +2956,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "gridcraft"
-version = "0.20.0"
-dependencies = [
- "arboard",
- "chrono",
- "craft-automation",
- "craft-control",
- "craft-nightly",
- "craft-print",
- "craft-ui",
- "craft-update",
- "eframe",
- "egui",
- "fmv-macos-events",
- "gridcraft-engine",
- "gridcraft-mcp",
- "gridcraft-sandbox",
- "gridcraft-ui-egui",
- "image",
- "log",
- "muda",
- "objc2 0.6.5",
- "objc2-app-kit 0.3.2",
- "pollster 1.0.1",
- "rfd",
- "serde_json",
- "winit",
- "winresource",
- "winsafe",
-]
-
-[[package]]
-name = "gridcraft-calc"
-version = "0.20.0"
-dependencies = [
- "gridcraft-core",
- "gridcraft-formula",
- "gridcraft-functions",
- "gridcraft-model",
- "gridcraft-numfmt",
- "log",
-]
-
-[[package]]
-name = "gridcraft-chart"
-version = "0.20.0"
-dependencies = [
- "gridcraft-calc",
- "gridcraft-core",
- "gridcraft-formula",
- "gridcraft-model",
- "gridcraft-numfmt",
- "serde",
-]
-
-[[package]]
-name = "gridcraft-cli"
-version = "0.20.0"
-dependencies = [
- "craft-control",
- "gridcraft-engine",
- "gridcraft-mcp",
- "gridcraft-sandbox",
- "log",
- "quick-xml 0.42.0",
- "serde_json",
- "zip",
-]
-
-[[package]]
-name = "gridcraft-core"
-version = "0.20.0"
-dependencies = [
- "chrono",
- "js-sys",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "gridcraft-dax"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "js-sys",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "gridcraft-engine"
-version = "0.20.0"
-dependencies = [
- "cap-std",
- "craft-csv",
- "craft-gridcraft-format",
- "getrandom 0.4.3",
- "gridcraft-calc",
- "gridcraft-chart",
- "gridcraft-core",
- "gridcraft-formula",
- "gridcraft-functions",
- "gridcraft-math",
- "gridcraft-model",
- "gridcraft-numfmt",
- "gridcraft-pdf",
- "gridcraft-xlsx",
- "image",
- "log",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.21",
- "unicode-segmentation",
- "web-time",
- "zip",
-]
-
-[[package]]
-name = "gridcraft-formula"
-version = "0.20.0"
-dependencies = [
- "gridcraft-core",
- "serde",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "gridcraft-functions"
-version = "0.20.0"
-dependencies = [
- "gridcraft-core",
- "regex",
-]
-
-[[package]]
-name = "gridcraft-math"
-version = "0.20.0"
-dependencies = [
- "ratex-font",
- "ratex-layout",
- "ratex-parser",
- "ratex-types",
-]
-
-[[package]]
-name = "gridcraft-mcp"
-version = "0.20.0"
-dependencies = [
- "craft-automation",
- "craft-control",
- "craft-mcp-server",
- "craft-ui",
- "egui",
- "gridcraft-engine",
- "log",
- "serde_json",
-]
-
-[[package]]
-name = "gridcraft-model"
-version = "0.20.0"
-dependencies = [
- "gridcraft-core",
- "gridcraft-formula",
- "gridcraft-math",
- "serde",
- "serde_json",
- "sha1 0.11.0",
- "sha2 0.11.1",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "gridcraft-numfmt"
-version = "0.20.0"
-dependencies = [
- "gridcraft-core",
-]
-
-[[package]]
-name = "gridcraft-pdf"
-version = "0.20.0"
-dependencies = [
- "craft-pdf",
- "craft-stream-codecs",
- "harfrust 0.12.0",
- "sha2 0.11.1",
- "skrifa 0.44.0",
- "unicode-bidi",
-]
-
-[[package]]
-name = "gridcraft-sandbox"
-version = "0.20.0"
-dependencies = [
- "landlock",
- "libc",
- "nix",
- "seccompiler",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "gridcraft-ui-egui"
-version = "0.20.0"
-dependencies = [
- "craft-automation",
- "craft-behavior",
- "craft-control",
- "craft-host",
- "craft-keymap",
- "craft-print",
- "craft-theme",
- "craft-ui",
- "craft-update",
- "craft-window",
- "egui",
- "egui_extras",
- "egui_kittest",
- "epaint_default_fonts",
- "gridcraft-chart",
- "gridcraft-engine",
- "gridcraft-xlsx",
- "image",
- "log",
- "serde",
- "serde_json",
- "skrifa 0.44.0",
- "sys-locale",
- "toml",
- "unicode-bidi",
- "web-sys",
- "web-time",
- "zbus",
-]
-
-[[package]]
-name = "gridcraft-web"
-version = "0.20.0"
-dependencies = [
- "craft-web-api",
- "craft-web-host",
- "eframe",
- "egui",
- "gridcraft-engine",
- "gridcraft-ui-egui",
- "js-sys",
- "log",
- "rfd",
- "serde_json",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
-]
-
-[[package]]
-name = "gridcraft-xlsx"
-version = "0.20.0"
-dependencies = [
- "craft-cfb",
- "craft-csv",
- "craft-drawingml",
- "craft-math",
- "craft-ods",
- "craft-offcrypto",
- "craft-opc",
- "craft-xls",
- "craft-xlsx",
- "craft-xml",
- "gridcraft-core",
- "gridcraft-formula",
- "gridcraft-functions",
- "gridcraft-math",
- "gridcraft-model",
- "quick-xml 0.42.0",
- "sha2 0.11.1",
- "thiserror 2.0.21",
- "zip",
-]
-
-[[package]]
 name = "guillotiere"
 version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7746,6 +7462,290 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a28ac98ddc8b9274cb41bb4d9d4d5c425b6020c50c46f25559911905610b4a88"
 
 [[package]]
+name = "werdensreken"
+version = "0.20.0"
+dependencies = [
+ "arboard",
+ "chrono",
+ "craft-automation",
+ "craft-control",
+ "craft-nightly",
+ "craft-print",
+ "craft-ui",
+ "craft-update",
+ "eframe",
+ "egui",
+ "fmv-macos-events",
+ "image",
+ "log",
+ "muda",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "pollster 1.0.1",
+ "rfd",
+ "serde_json",
+ "werdensreken-engine",
+ "werdensreken-mcp",
+ "werdensreken-sandbox",
+ "werdensreken-ui-egui",
+ "winit",
+ "winresource",
+ "winsafe",
+]
+
+[[package]]
+name = "werdensreken-calc"
+version = "0.20.0"
+dependencies = [
+ "log",
+ "werdensreken-core",
+ "werdensreken-formula",
+ "werdensreken-functions",
+ "werdensreken-model",
+ "werdensreken-numfmt",
+]
+
+[[package]]
+name = "werdensreken-chart"
+version = "0.20.0"
+dependencies = [
+ "serde",
+ "werdensreken-calc",
+ "werdensreken-core",
+ "werdensreken-formula",
+ "werdensreken-model",
+ "werdensreken-numfmt",
+]
+
+[[package]]
+name = "werdensreken-cli"
+version = "0.20.0"
+dependencies = [
+ "craft-control",
+ "log",
+ "quick-xml 0.42.0",
+ "serde_json",
+ "werdensreken-engine",
+ "werdensreken-mcp",
+ "werdensreken-sandbox",
+ "zip",
+]
+
+[[package]]
+name = "werdensreken-core"
+version = "0.20.0"
+dependencies = [
+ "chrono",
+ "js-sys",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "werdensreken-dax"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "js-sys",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "werdensreken-engine"
+version = "0.20.0"
+dependencies = [
+ "cap-std",
+ "craft-csv",
+ "craft-gridcraft-format",
+ "getrandom 0.4.3",
+ "image",
+ "log",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror 2.0.21",
+ "unicode-segmentation",
+ "web-time",
+ "werdensreken-calc",
+ "werdensreken-chart",
+ "werdensreken-core",
+ "werdensreken-formula",
+ "werdensreken-functions",
+ "werdensreken-math",
+ "werdensreken-model",
+ "werdensreken-numfmt",
+ "werdensreken-pdf",
+ "werdensreken-xlsx",
+ "zip",
+]
+
+[[package]]
+name = "werdensreken-formula"
+version = "0.20.0"
+dependencies = [
+ "serde",
+ "thiserror 2.0.21",
+ "werdensreken-core",
+]
+
+[[package]]
+name = "werdensreken-functions"
+version = "0.20.0"
+dependencies = [
+ "regex",
+ "werdensreken-core",
+]
+
+[[package]]
+name = "werdensreken-math"
+version = "0.20.0"
+dependencies = [
+ "ratex-font",
+ "ratex-layout",
+ "ratex-parser",
+ "ratex-types",
+]
+
+[[package]]
+name = "werdensreken-mcp"
+version = "0.20.0"
+dependencies = [
+ "craft-automation",
+ "craft-control",
+ "craft-mcp-server",
+ "craft-ui",
+ "egui",
+ "log",
+ "serde_json",
+ "werdensreken-engine",
+]
+
+[[package]]
+name = "werdensreken-model"
+version = "0.20.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "sha1 0.11.0",
+ "sha2 0.11.1",
+ "thiserror 2.0.21",
+ "werdensreken-core",
+ "werdensreken-formula",
+ "werdensreken-math",
+]
+
+[[package]]
+name = "werdensreken-numfmt"
+version = "0.20.0"
+dependencies = [
+ "werdensreken-core",
+]
+
+[[package]]
+name = "werdensreken-pdf"
+version = "0.20.0"
+dependencies = [
+ "craft-pdf",
+ "craft-stream-codecs",
+ "harfrust 0.12.0",
+ "sha2 0.11.1",
+ "skrifa 0.44.0",
+ "unicode-bidi",
+]
+
+[[package]]
+name = "werdensreken-sandbox"
+version = "0.20.0"
+dependencies = [
+ "landlock",
+ "libc",
+ "nix",
+ "seccompiler",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "werdensreken-ui-egui"
+version = "0.20.0"
+dependencies = [
+ "craft-automation",
+ "craft-behavior",
+ "craft-control",
+ "craft-host",
+ "craft-keymap",
+ "craft-print",
+ "craft-theme",
+ "craft-ui",
+ "craft-update",
+ "craft-window",
+ "egui",
+ "egui_extras",
+ "egui_kittest",
+ "epaint_default_fonts",
+ "image",
+ "log",
+ "serde",
+ "serde_json",
+ "skrifa 0.44.0",
+ "sys-locale",
+ "toml",
+ "unicode-bidi",
+ "web-sys",
+ "web-time",
+ "werdensreken-chart",
+ "werdensreken-engine",
+ "werdensreken-xlsx",
+ "zbus",
+]
+
+[[package]]
+name = "werdensreken-web"
+version = "0.20.0"
+dependencies = [
+ "craft-web-api",
+ "craft-web-host",
+ "eframe",
+ "egui",
+ "js-sys",
+ "log",
+ "rfd",
+ "serde_json",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+ "werdensreken-engine",
+ "werdensreken-ui-egui",
+]
+
+[[package]]
+name = "werdensreken-xlsx"
+version = "0.20.0"
+dependencies = [
+ "craft-cfb",
+ "craft-csv",
+ "craft-drawingml",
+ "craft-math",
+ "craft-ods",
+ "craft-offcrypto",
+ "craft-opc",
+ "craft-xls",
+ "craft-xlsx",
+ "craft-xml",
+ "quick-xml 0.42.0",
+ "sha2 0.11.1",
+ "thiserror 2.0.21",
+ "werdensreken-core",
+ "werdensreken-formula",
+ "werdensreken-functions",
+ "werdensreken-math",
+ "werdensreken-model",
+ "zip",
+]
+
+[[package]]
 name = "wgpu"
 version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -8462,8 +8462,8 @@ checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
 name = "xtask"
 version = "0.20.0"
 dependencies = [
- "gridcraft-engine",
  "serde_json",
+ "werdensreken-engine",
 ]
 
 [[package]]

@@ -1,11 +1,11 @@
-//! Data-type, literal and operator-table tests for `gridcraft-dax`.
+//! Data-type, literal and operator-table tests for `werdensreken-dax`.
 
-use gridcraft_dax::ast::{DateTimeLiteral, Expr, ExprKind, Literal};
-use gridcraft_dax::types::{
+use werdensreken_dax::ast::{DateTimeLiteral, Expr, ExprKind, Literal};
+use werdensreken_dax::types::{
     DataType, InferredType, PseudoType, TypeError, arithmetic_type, binary_type, comparison_coercion, comparison_compatible, comparison_type,
     infer_type, literal_type, numeric_matrix_order, unary_type,
 };
-use gridcraft_dax::{BinaryOp, Span, TokenKind, UnaryOp, parse_expression, print_expression, tokenize};
+use werdensreken_dax::{BinaryOp, Span, TokenKind, UnaryOp, parse_expression, print_expression, tokenize};
 
 fn parse(src: &str) -> Expr {
     match parse_expression(src) {

@@ -1,6 +1,6 @@
 {
   "schema": "craft-nightly-release-policy/v3",
-  "repository": "storytold/gridcraft",
+  "repository": "Theberas04/werdensreken",
   "repository_id": 1408285582,
   "producer_workflow_id": 429713469,
   "producer_workflow_path": ".github/workflows/nightly.yml",
@@ -19,8 +19,8 @@
   "max_age_seconds": 86400,
   "candidate_policy": {
     "schema": "craft-nightly-candidate-policy/v3",
-    "epoch": "gridcraft-nightly-20261124",
-    "repository": "storytold/gridcraft",
+    "epoch": "werdensreken-nightly-20261124",
+    "repository": "Theberas04/werdensreken",
     "branch": "main",
     "required_workflows": [
       {
@@ -36,11 +36,11 @@
       }
     ],
     "sonar": {
-      "organization": "storytold",
-      "project": "storytold_gridcraft",
+      "organization": "Theberas04",
+      "project": "Theberas04_werdensreken",
       "app_id": 12526,
       "check_name": "SonarCloud Code Analysis",
-      "details_url": "https://sonarcloud.io/dashboard?id=storytold_gridcraft&branch=main",
+      "details_url": "https://sonarcloud.io/dashboard?id=Theberas04_werdensreken&branch=main",
       "issue_types": [
         "VULNERABILITY"
       ],

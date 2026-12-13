@@ -18,7 +18,7 @@
   imports keys.
 
 .EXAMPLE
-  pwsh packaging/windows/sign.ps1 dist/gridcraft.exe dist/gridcraft.msi
+  pwsh packaging/windows/sign.ps1 dist/werdensreken.exe dist/werdensreken.msi
 #>
 param(
   [Parameter(Position = 0, ValueFromRemainingArguments = $true)]
@@ -86,8 +86,8 @@ if (-not $haveCert -and -not $haveAzure) {
 }
 
 $script:SignTool = Find-SignTool
-$common = @('sign', '/v', '/fd', 'SHA256', '/td', 'SHA256', '/d', 'GridCraft', '/du', 'https://github.com/storytold/gridcraft')
-$tmp = Join-Path ([IO.Path]::GetTempPath()) "gridcraft-sign-$([IO.Path]::GetRandomFileName())"
+$common = @('sign', '/v', '/fd', 'SHA256', '/td', 'SHA256', '/d', 'Werdens Reken', '/du', 'https://github.com/Theberas04/werdens-reken')
+$tmp = Join-Path ([IO.Path]::GetTempPath()) "werdensreken-sign-$([IO.Path]::GetRandomFileName())"
 New-Item -ItemType Directory -Path $tmp | Out-Null
 
 try {

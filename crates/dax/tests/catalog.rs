@@ -2,9 +2,9 @@
 
 use std::collections::BTreeMap;
 
-use gridcraft_dax::functions::{FunctionCategory, ReturnType, catalog, lookup};
-use gridcraft_dax::parse_expression;
-use gridcraft_dax::types::{DataType, InferredType, infer_type};
+use werdensreken_dax::functions::{FunctionCategory, ReturnType, catalog, lookup};
+use werdensreken_dax::parse_expression;
+use werdensreken_dax::types::{DataType, InferredType, infer_type};
 
 #[test]
 fn every_category_has_functions_and_names_are_unique() {

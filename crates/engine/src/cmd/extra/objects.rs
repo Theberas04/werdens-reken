@@ -1,4 +1,4 @@
-use gridcraft_model::ObjKind;
+use werdensreken_model::ObjKind;
 
 use super::chart::format_series;
 use super::{

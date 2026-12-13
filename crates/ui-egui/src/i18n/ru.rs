@@ -253,7 +253,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Command\nPalette" => "Палитра\nкоманд",
         "Agent\nControl" => "Управление\nагентом",
         "Action\nJournal" => "Журнал\nдействий",
-        "About\nGridCraft" => "О\nGridCraft",
+        "About\nWerdens Reken" => "О\nWerdens Reken",
         "Share" => "Поделиться",
         "Add Chart\nElement" => "Добавить элемент\nдиаграммы",
         "Change\nChart Type" => "Изменить тип\nдиаграммы",
@@ -382,7 +382,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Options" => "Параметры",
         "Account" => "Учетная запись",
         "Product Information" => "Сведения о продукте",
-        "About GridCraft" => "О программе GridCraft",
+        "About Werdens Reken" => "О программе Werdens Reken",
         "Version" => "Версия",
         "Platform" => "Платформа",
         "Licence" => "Лицензия",
@@ -478,8 +478,8 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "+ Add Level" => "+ Добавить уровень",
         "100% Stacked Bar" => "Нормированная линейчатая",
         "100% Stacked Column" => "Нормированная гистограмма",
-        "A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft." => {
-            "Электронные таблицы с открытым исходным кодом, написанные с нуля на Rust. Часть ArtCraft."
+        "A clean-room, open-source, Rust-native spreadsheet. Part of Werdens Media." => {
+            "Электронные таблицы с открытым исходным кодом, написанные с нуля на Rust. Часть Werdens Media."
         }
         "About" => "О программе",
         "Accessibility" => "Доступность",
@@ -508,8 +508,8 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Any value" => "Любое значение",
         "Area" => "С областями",
         "At each change in (column letter):" => "При каждом изменении в (буква столбца):",
-        "Automation in this workbook. GridCraft runs its own scripts; a file's VBA project is preserved but not executed." => {
-            "Автоматизация в этой книге. GridCraft выполняет собственные сценарии; проект VBA из файла сохраняется, но не выполняется."
+        "Automation in this workbook. Werdens Reken runs its own scripts; a file's VBA project is preserved but not executed." => {
+            "Автоматизация в этой книге. Werdens Reken выполняет собственные сценарии; проект VBA из файла сохраняется, но не выполняется."
         }
         "Background Color:" => "Цвет фона:",
         "Before sheet (position, 0 = first):" => "Перед листом (позиция, 0 = первый):",
@@ -661,8 +661,8 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Goal Seek" => "Подбор параметра",
         "Gradebook" => "Журнал оценок",
         "Green Fill with Dark Green Text" => "Зелёная заливка и тёмно-зелёный текст",
-        "GridCraft is fully drivable by agents. Every menu item, button and gesture is a command:" => {
-            "GridCraft полностью управляется агентами. Каждый пункт меню, кнопка и жест — это команда:"
+        "Werdens Reken is fully drivable by agents. Every menu item, button and gesture is a command:" => {
+            "Werdens Reken полностью управляется агентами. Каждый пункт меню, кнопка и жест — это команда:"
         }
         "Grouped By:" => "Группировать по:",
         "Growth" => "Рост",
@@ -679,7 +679,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Horizontal (Category) Axis Labels:" => "Подписи горизонтальной оси (категории):",
         "Horizontal axis title:" => "Название горизонтальной оси:",
         "Household Budget" => "Семейный бюджет",
-        "How agents drive GridCraft (MCP / control channel)" => "Как агенты управляют GridCraft (MCP / канал управления)",
+        "How agents drive Werdens Reken (MCP / control channel)" => "Как агенты управляют Werdens Reken (MCP / канал управления)",
         "Hypothesized Mean Difference:" => "Предполагаемая разность средних:",
         "Ignore Once" => "Пропустить один раз",
         "Ignore blank" => "Игнорировать пустые ячейки",
@@ -708,7 +708,7 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Insert…" => "Вставить…",
         "Interpolation" => "Интерполяция",
         "Interval:" => "Интервал:",
-        "Join the ArtCraft Discord" => "Присоединиться к Discord ArtCraft",
+        "Join the Werdens Media Discord" => "Присоединиться к Discord Werdens Media",
         "Justify" => "По ширине",
         "Keep" => "Оставить",
         "Keep Solver Solution" => "Оставить найденное решение",
@@ -1074,8 +1074,8 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Distinct Count" => "Число уникальных",
         "Summarize by Distinct Count" => "Итоги по числу уникальных",
         "A calculated field can't use Distinct Count." => "Вычисляемое поле не может использовать число уникальных.",
-        "This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count." => {
-            "В этой книге есть сводная таблица с полем значений «Число уникальных». В файле .xlsx оно сохраняется как обычное Количество вместе с меткой, которую читает только GridCraft, поэтому команда Обновить в Excel превращает его в обычное количество."
+        "This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only Werdens Reken reads, so Excel's Refresh turns it into a plain count." => {
+            "В этой книге есть сводная таблица с полем значений «Число уникальных». В файле .xlsx оно сохраняется как обычное Количество вместе с меткой, которую читает только Werdens Reken, поэтому команда Обновить в Excel превращает его в обычное количество."
         }
         "My list has headers" => "Мои данные содержат заголовки",
         "Sort by" => "Сортировать по",

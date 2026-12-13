@@ -54,7 +54,7 @@ fn main() {
     res.set_icon(build_channel::windows_icon_path(nightly))
         .set("ProductName", if nightly { "Werdens Reken Nightly" } else { "Werdens Reken" })
         .set("FileDescription", if nightly { "Werdens Reken Nightly spreadsheet" } else { "Werdens Reken spreadsheet" })
-        .set("CompanyName", "Learning Machines LLC")
+        .set("CompanyName", "Werdens Media")
         .set("LegalCopyright", "Copyright (c) the Werdens Reken authors. MIT OR Apache-2.0.")
         .set("OriginalFilename", "werdensreken.exe")
         .set("InternalName", "werdensreken");

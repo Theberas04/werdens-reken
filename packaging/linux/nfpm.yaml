@@ -13,7 +13,7 @@ release: 1
 section: misc
 priority: optional
 maintainer: ${WERDENSREKEN_MAINTAINER}
-vendor: Learning Machines LLC
+vendor: Werdens Media
 homepage: https://github.com/Theberas04/werdens-reken
 license: MIT OR Apache-2.0
 description: |-

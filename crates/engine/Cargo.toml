@@ -27,7 +27,7 @@ werdensreken-chart = { workspace = true }
 werdensreken-pdf = { workspace = true }
 werdensreken-math = { workspace = true }
 image = { workspace = true }
-unicode-segmentation = "=1.13.3"
+unicode-segmentation = "=1.14.0"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 cap-std = "4.0.3"
